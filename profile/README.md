@@ -13,7 +13,6 @@ The **showcase** is a live demonstration of the finished product. Open it to see
 | Repository | What it holds |
 | :--- | :--- |
 | [`cli`](https://github.com/catchbin/cli) | Prebuilt releases of the `catchbin` command-line tool. Archived. |
-| [`homebrew-tap`](https://github.com/catchbin/homebrew-tap) | The retired Homebrew tap for the CLI. Archived. |
 
 ## What catchbin did
 
@@ -25,4 +24,4 @@ The **showcase** is a live demonstration of the finished product. Open it to see
 
 ## Who ran it
 
-catchbin was a product name. [Opening Move Pty Ltd](https://catchbin.io/contact) operated it.
+catchbin was a product name. [Opening Move Pty Ltd](https://openingmove.com.au) operated it.
